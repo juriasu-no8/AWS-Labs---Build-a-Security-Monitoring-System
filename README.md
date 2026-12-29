@@ -168,5 +168,11 @@ After enabling direct CloudTrail SNS notifications, my inbox started receiving a
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-monitoring_d7e8f9g0)
 
 ---
+# Conclusion
 
+This project showed me that setting up a security alert isn't the same as having one that works. Every component was in place before the first test, yet no email arrived. If I hadn't tested it, I would have assumed the secret was being monitored when it wasn't.
+
+I also learned that a useful alert needs a clear purpose. Being notified of every new log file gave me more emails but less useful information, while one targeted alarm told me exactly what I needed to know. In a security team, that difference affects how quickly analysts notice a real threat.
+
+My next step would be to add more context to each alert, including who accessed the secret, when and from which IP address, along with short instructions for responding. I would also test the alarm regularly, so that a fault in the monitoring is found before a real incident.
 ---
