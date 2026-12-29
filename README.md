@@ -8,7 +8,7 @@
 **Email:** juliusjaramillo08@gmail.com
 
 ---
-Executive Summary
+# Executive Summary
 
 Stored passwords and access keys are prime targets for attackers, and without monitoring, an organisation may not know that one has been viewed. This training project built an alert system in Amazon Web Services (AWS) that sends an email whenever a protected secret is accessed.
 
@@ -17,6 +17,7 @@ The system records account activity, picks out each time the secret is retrieved
 I also compared this approach with sending a notification for every new activity log. That produced frequent, low-value emails, while the targeted alarm reported only the event that mattered. For a live system, I would exclude expected access by approved applications, so that staff can focus on unusual activity.
 
 Tools: AWS CloudTrail, CloudWatch, SNS, Secrets Manager, S3, AWS CLI
+
 ---
 
 ![Image](http://learn.nextwork.org/amused_brown_quiet_lemon/uploads/aws-security-monitoring_reghtjy)
